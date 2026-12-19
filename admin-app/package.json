@@ -1,0 +1,20 @@
+{
+  "name": "manto-admin",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "@wix/design-system": "^1.363.0",
+    "@wix/wix-ui-icons-common": "^3.199.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4",
+    "@vitejs/plugin-react": "^6.3.1"
+  }
+}

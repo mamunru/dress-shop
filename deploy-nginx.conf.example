@@ -1,0 +1,7 @@
+# TLS terminates at nginx; the Node app listens on 127.0.0.1:4000. Set TRUST_PROXY=1 and NODE_ENV=production.
+server{listen 80;server_name shop.example.com;return 301 https://$host$request_uri;}
+server{listen 443 ssl http2;server_name shop.example.com;
+ ssl_certificate /etc/letsencrypt/live/shop.example.com/fullchain.pem;ssl_certificate_key /etc/letsencrypt/live/shop.example.com/privkey.pem;
+ client_max_body_size 11m;            # 10 MB photo + form fields
+ location / {proxy_pass http://127.0.0.1:4000;proxy_set_header Host $host;proxy_set_header X-Forwarded-For $remote_addr;proxy_set_header X-Forwarded-Proto https;proxy_read_timeout 60s;}
+ location ~ /\. {deny all;}}

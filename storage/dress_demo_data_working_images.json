@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "product_name": "Floral Georgette Maxi Dress",
+    "category": "Maxi Dress",
+    "price_bdt": 2450,
+    "rating": 4.8,
+    "reviews_count": 124,
+    "details": "White and teal floral printed georgette maxi dress with V-neckline and flutter sleeves.",
+    "image_url": "https://images.unsplash.com/photo-1791232776282-99cdff31cc23?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1791232776282-99cdff31cc23?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1789110853239-56a3f1f2142e?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 2,
+    "product_name": "Emerald Green Velvet Midi Dress",
+    "category": "Party Dress",
+    "price_bdt": 3800,
+    "rating": 4.6,
+    "reviews_count": 89,
+    "details": "Rich emerald green velvet one-shoulder midi dress with belted waist and side slit.",
+    "image_url": "https://images.unsplash.com/photo-1760893107459-083fc58dee41?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1760893107459-083fc58dee41?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1768632066820-a88f086fffba?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 3,
+    "product_name": "Cotton Block Print Kurti Set",
+    "category": "Ethnic / Casual",
+    "price_bdt": 1350,
+    "rating": 4.5,
+    "reviews_count": 210,
+    "details": "Breathable 100% cotton co-ord kurti set with lavender and teal floral hand-block prints.",
+    "image_url": "https://images.unsplash.com/photo-1789110853239-56a3f1f2142e?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1789110853239-56a3f1f2142e?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1615164279837-6ffc916eb133?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 4,
+    "product_name": "Pastel Pink Embroidered Anarkali Suit",
+    "category": "Festive Wear",
+    "price_bdt": 4500,
+    "rating": 4.9,
+    "reviews_count": 53,
+    "details": "Three-piece baby pink fox georgette Anarkali suit with thread embroidery and sheer dupatta.",
+    "image_url": "https://images.unsplash.com/photo-1768632066820-a88f086fffba?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1768632066820-a88f086fffba?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1791232776282-99cdff31cc23?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 5,
+    "product_name": "White Linen Shirt Dress",
+    "category": "Casual Wear",
+    "price_bdt": 1950,
+    "rating": 4.6,
+    "reviews_count": 142,
+    "details": "Crisp white woven linen collared button-down long sleeve shirt dress with waist belt.",
+    "image_url": "https://images.unsplash.com/photo-1615164279837-6ffc916eb133?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1615164279837-6ffc916eb133?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1760893107459-083fc58dee41?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 6,
+    "product_name": "Maroon Sequin Evening Gown",
+    "category": "Party Gown",
+    "price_bdt": 5500,
+    "rating": 4.9,
+    "reviews_count": 34,
+    "details": "Floor-length burgundy sequin evening gown with thin straps, lace-up back, and side slit.",
+    "image_url": "https://images.unsplash.com/photo-1791232776282-99cdff31cc23?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1791232776282-99cdff31cc23?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1789110853239-56a3f1f2142e?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 7,
+    "product_name": "Burgundy Satin Wrap Dress",
+    "category": "Evening Dress",
+    "price_bdt": 3200,
+    "rating": 4.7,
+    "reviews_count": 64,
+    "details": "Smooth burgundy satin wrap dress with tie waist and split sleeves.",
+    "image_url": "https://images.unsplash.com/photo-1760893107459-083fc58dee41?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1760893107459-083fc58dee41?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1768632066820-a88f086fffba?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 8,
+    "product_name": "Black Polka Dot Midi Slip Dress",
+    "category": "Casual / Party",
+    "price_bdt": 2100,
+    "rating": 4.4,
+    "reviews_count": 78,
+    "details": "Black satin slip dress with white polka dots and adjustable straps.",
+    "image_url": "https://images.unsplash.com/photo-1789110853239-56a3f1f2142e?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1789110853239-56a3f1f2142e?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1615164279837-6ffc916eb133?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 9,
+    "product_name": "Royal Blue Silk Salwar Kameez",
+    "category": "Ethnic / Festive",
+    "price_bdt": 3600,
+    "rating": 4.8,
+    "reviews_count": 97,
+    "details": "Royal blue silk kameez paired with straight trousers and printed chiffon dupatta.",
+    "image_url": "https://images.unsplash.com/photo-1768632066820-a88f086fffba?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1768632066820-a88f086fffba?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1791232776282-99cdff31cc23?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 10,
+    "product_name": "Mustard Yellow A-Line Sundress",
+    "category": "Summer Dress",
+    "price_bdt": 1650,
+    "rating": 4.3,
+    "reviews_count": 61,
+    "details": "Sleeveless mustard yellow viscose sundress tailored for warm weather.",
+    "image_url": "https://images.unsplash.com/photo-1615164279837-6ffc916eb133?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1615164279837-6ffc916eb133?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1760893107459-083fc58dee41?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 11,
+    "product_name": "Navy Blue Pleated Midaxi Dress",
+    "category": "Formal / Party",
+    "price_bdt": 2850,
+    "rating": 4.5,
+    "reviews_count": 72,
+    "details": "Accordion pleated navy blue midaxi dress with subtle puffed shoulders.",
+    "image_url": "https://images.unsplash.com/photo-1791232776282-99cdff31cc23?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1791232776282-99cdff31cc23?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1789110853239-56a3f1f2142e?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 12,
+    "product_name": "Ivory Lace Boho Dress",
+    "category": "Casual / Vacation",
+    "price_bdt": 2300,
+    "rating": 4.7,
+    "reviews_count": 48,
+    "details": "Crochet lace ivory midi dress with scalloped hem and cotton lining.",
+    "image_url": "https://images.unsplash.com/photo-1760893107459-083fc58dee41?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1760893107459-083fc58dee41?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1768632066820-a88f086fffba?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 13,
+    "product_name": "Teal Green Chanderi Straight Suit",
+    "category": "Ethnic Wear",
+    "price_bdt": 3400,
+    "rating": 4.6,
+    "reviews_count": 83,
+    "details": "Three-piece teal Chanderi silk suit with zari border and straight pants.",
+    "image_url": "https://images.unsplash.com/photo-1789110853239-56a3f1f2142e?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1789110853239-56a3f1f2142e?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1615164279837-6ffc916eb133?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 14,
+    "product_name": "Classic Little Black Dress",
+    "category": "Party Dress",
+    "price_bdt": 2200,
+    "rating": 4.8,
+    "reviews_count": 156,
+    "details": "Tailored knee-length black crepe dress with square neckline.",
+    "image_url": "https://images.unsplash.com/photo-1768632066820-a88f086fffba?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1768632066820-a88f086fffba?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1791232776282-99cdff31cc23?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 15,
+    "product_name": "Lavender Tiered Ruffle Dress",
+    "category": "Casual / Brunch",
+    "price_bdt": 1850,
+    "rating": 4.4,
+    "reviews_count": 69,
+    "details": "Soft lavender cotton-blend dress with ruffled tiers and puff sleeves.",
+    "image_url": "https://images.unsplash.com/photo-1615164279837-6ffc916eb133?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1615164279837-6ffc916eb133?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1760893107459-083fc58dee41?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 16,
+    "product_name": "Olive Green Cargo Shirt Dress",
+    "category": "Streetwear / Casual",
+    "price_bdt": 2050,
+    "rating": 4.2,
+    "reviews_count": 41,
+    "details": "Utility-style olive green twill shirt dress with drawstring waist.",
+    "image_url": "https://images.unsplash.com/photo-1791232776282-99cdff31cc23?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1791232776282-99cdff31cc23?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1789110853239-56a3f1f2142e?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 17,
+    "product_name": "Crimson Red Off-Shoulder Dress",
+    "category": "Party Dress",
+    "price_bdt": 3100,
+    "rating": 4.7,
+    "reviews_count": 58,
+    "details": "Fitted crimson red midi dress with folded off-shoulder neckline.",
+    "image_url": "https://images.unsplash.com/photo-1760893107459-083fc58dee41?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1760893107459-083fc58dee41?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1768632066820-a88f086fffba?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 18,
+    "product_name": "Peach Georgette Embroidered Kaftan",
+    "category": "Ethnic / Lounge",
+    "price_bdt": 2600,
+    "rating": 4.6,
+    "reviews_count": 92,
+    "details": "Relaxed-fit peach georgette kaftan with mirror-work neckline.",
+    "image_url": "https://images.unsplash.com/photo-1789110853239-56a3f1f2142e?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1789110853239-56a3f1f2142e?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1615164279837-6ffc916eb133?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 19,
+    "product_name": "Denim Pinafore Midi Dress",
+    "category": "Casual Wear",
+    "price_bdt": 1900,
+    "rating": 4.5,
+    "reviews_count": 105,
+    "details": "Medium-wash blue denim pinafore with front buttons and patch pockets.",
+    "image_url": "https://images.unsplash.com/photo-1768632066820-a88f086fffba?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1768632066820-a88f086fffba?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1791232776282-99cdff31cc23?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 20,
+    "product_name": "Champagne Gold Silk Slip Gown",
+    "category": "Evening / Formal",
+    "price_bdt": 4200,
+    "rating": 4.9,
+    "reviews_count": 37,
+    "details": "Minimalist champagne gold silk-blend bias-cut gown with cowl neck.",
+    "image_url": "https://images.unsplash.com/photo-1615164279837-6ffc916eb133?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1615164279837-6ffc916eb133?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1760893107459-083fc58dee41?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 21,
+    "product_name": "Sage Green Smocked Midi Dress",
+    "category": "Casual / Summer",
+    "price_bdt": 1950,
+    "rating": 4.5,
+    "reviews_count": 64,
+    "details": "Lightweight sage green cotton midi dress with smocked bodice and puff sleeves.",
+    "image_url": "https://images.unsplash.com/photo-1791232776282-99cdff31cc23?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1791232776282-99cdff31cc23?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1789110853239-56a3f1f2142e?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 22,
+    "product_name": "Dusty Rose Organza Party Dress",
+    "category": "Party Dress",
+    "price_bdt": 3350,
+    "rating": 4.7,
+    "reviews_count": 46,
+    "details": "Sheer dusty rose organza overlay dress with satin lining and bow tie waist.",
+    "image_url": "https://images.unsplash.com/photo-1760893107459-083fc58dee41?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1760893107459-083fc58dee41?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1768632066820-a88f086fffba?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 23,
+    "product_name": "Indigo Block Print Kaftan Kurti",
+    "category": "Ethnic / Casual",
+    "price_bdt": 1450,
+    "rating": 4.6,
+    "reviews_count": 118,
+    "details": "Indigo dyed pure cotton kaftan kurti with geometric hand-block printing.",
+    "image_url": "https://images.unsplash.com/photo-1789110853239-56a3f1f2142e?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1789110853239-56a3f1f2142e?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1615164279837-6ffc916eb133?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 24,
+    "product_name": "Coral Pink Pleated Halter Gown",
+    "category": "Evening Gown",
+    "price_bdt": 3950,
+    "rating": 4.8,
+    "reviews_count": 29,
+    "details": "Chiffon halter-neck evening gown in coral pink with pleated waist detailing.",
+    "image_url": "https://images.unsplash.com/photo-1768632066820-a88f086fffba?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1768632066820-a88f086fffba?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1791232776282-99cdff31cc23?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 25,
+    "product_name": "Charcoal Grey Knit Sweater Dress",
+    "category": "Winter / Casual",
+    "price_bdt": 2500,
+    "rating": 4.4,
+    "reviews_count": 81,
+    "details": "Ribbed charcoal grey turtleneck knit midi dress with soft fleece lining.",
+    "image_url": "https://images.unsplash.com/photo-1615164279837-6ffc916eb133?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1615164279837-6ffc916eb133?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1760893107459-083fc58dee41?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 26,
+    "product_name": "Mint Green Chiffon Saree Gown",
+    "category": "Festive Wear",
+    "price_bdt": 4800,
+    "rating": 4.9,
+    "reviews_count": 52,
+    "details": "Pre-draped mint green chiffon saree gown with pearl embellished blouse.",
+    "image_url": "https://images.unsplash.com/photo-1791232776282-99cdff31cc23?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1791232776282-99cdff31cc23?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1789110853239-56a3f1f2142e?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 27,
+    "product_name": "Rust Orange Linen Wrap Dress",
+    "category": "Casual Wear",
+    "price_bdt": 2150,
+    "rating": 4.5,
+    "reviews_count": 67,
+    "details": "Rust orange linen-blend wrap dress with short sleeves and side pockets.",
+    "image_url": "https://images.unsplash.com/photo-1760893107459-083fc58dee41?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1760893107459-083fc58dee41?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1768632066820-a88f086fffba?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 28,
+    "product_name": "Silver Metallic Party Mini Dress",
+    "category": "Party Dress",
+    "price_bdt": 2900,
+    "rating": 4.3,
+    "reviews_count": 39,
+    "details": "Sleeveless silver shimmer mini dress with draped neckline for evening parties.",
+    "image_url": "https://images.unsplash.com/photo-1789110853239-56a3f1f2142e?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1789110853239-56a3f1f2142e?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1615164279837-6ffc916eb133?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 29,
+    "product_name": "Beige Trench Coat Midi Dress",
+    "category": "Formal / Chic",
+    "price_bdt": 3100,
+    "rating": 4.7,
+    "reviews_count": 55,
+    "details": "Double-breasted beige cotton twill trench-style midi dress with waist belt.",
+    "image_url": "https://images.unsplash.com/photo-1768632066820-a88f086fffba?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1768632066820-a88f086fffba?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1791232776282-99cdff31cc23?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  },
+  {
+    "id": 30,
+    "product_name": "Plum Purple Velvet Sharara Set",
+    "category": "Festive Wear",
+    "price_bdt": 4950,
+    "rating": 4.8,
+    "reviews_count": 43,
+    "details": "Deep plum velvet short kurti paired with flared sharara pants and gold border dupatta.",
+    "image_url": "https://images.unsplash.com/photo-1615164279837-6ffc916eb133?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+    "multiple_images": {
+      "front": "https://images.unsplash.com/photo-1615164279837-6ffc916eb133?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+      "back": "https://images.unsplash.com/photo-1760893107459-083fc58dee41?auto=format&fit=crop&fm=jpg&q=80&w=1200"
+    },
+    "image_source": "Unsplash (demo fashion photography)"
+  }
+]
