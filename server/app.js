@@ -13,7 +13,7 @@ app.disable('x-powered-by');app.set('trust proxy',cfg.trustProxy==='0'?false:isN
 app.use(headers);
 const pubDir=path.resolve('public');
 // Admin app (Wix Design System) is served with its own CSP: identical to the site's plus the WDS font CDN for fonts only.
-const adminCsp="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' https://static.parastorage.com data:; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'";
+const adminCsp="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' https://static.parastorage.com data:; img-src 'self' data: blob: https://images.unsplash.com; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'";
 app.get(['/admin','/admin/'],(req,res)=>res.set('Content-Security-Policy',adminCsp).set('Cache-Control','no-store').sendFile(path.join(pubDir,'admin','index.html')));
 // Clean product details URLs (/product/<slug>): the page itself loads product data from /api/v1/products/:slug.
 app.get('/product/:slug',(req,res)=>res.set('Cache-Control','no-cache').sendFile(path.join(pubDir,'product.html')));

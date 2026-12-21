@@ -33,11 +33,14 @@ r.post('/auth/login',limits.auth,wrap(async(req,res)=>{const b=parse(z.object({e
 r.post('/auth/logout',wrap(async(req,res)=>{await endSession(req,res,'user');res.json({ok:true})}));
 r.get('/auth/me',(req,res)=>res.json({user:req.user?{name:req.user.name,email:req.user.email}:null}));
 // ---- public settings & promotions (all read from DB)
-r.get('/settings',wrap(async(req,res)=>res.json({currency:'BDT',...await cartSettings(),tryonConsentVersion:await setting('consent_version',process.env.CONSENT_POLICY_VERSION||'2026-12-01')})));
+r.get('/settings',wrap(async(req,res)=>res.json({currency:'BDT',...await cartSettings(),tryonConsentVersion:await setting('consent_version',process.env.CONSENT_POLICY_VERSION||'2026-12-01'),site:{name:await setting('site_name','MANTO'),title:await setting('site_title','MANTO – Autumn/Winter 2026'),address:await setting('site_address',''),logo:await setting('site_logo',''),seoDescription:await setting('seo_description',''),seoKeywords:await setting('seo_keywords',''),gaMeasurementId:await setting('ga_measurement_id','')}})));
 r.get('/coupons',wrap(async(req,res)=>res.json((await q('SELECT code,percent_off percentOff FROM coupons WHERE active=1 AND (expires_at IS NULL OR expires_at>UTC_TIMESTAMP()) ORDER BY percent_off DESC LIMIT 10')).map(x=>({code:x.code,percentOff:x.percentOff})))));
 // ---- catalogue
 r.get('/categories',wrap(async(req,res)=>res.json(await q("SELECT name,slug,image_url FROM categories WHERE status='active' ORDER BY name"))));
 r.get('/banners',wrap(async(req,res)=>res.json(await q('SELECT id,title,subtitle,image_url,link_url FROM banners WHERE active=1 ORDER BY sort_order,id'))));
+r.get('/deals',wrap(async(req,res)=>{const rows=await q("SELECT d.id deal_id,d.is_featured,p.*,c.name category,c.slug categorySlug FROM deals d JOIN products p ON p.id=d.product_id JOIN categories c ON c.id=p.category_id WHERE d.active=1 AND p.status='active' AND c.status='active' ORDER BY d.is_featured DESC,d.sort_order,d.id");
+ const items=(await withSizes(rows)).map((p,i)=>({...p,dealId:rows[i].deal_id,featured:!!rows[i].is_featured}));
+ res.json({featured:items.find(x=>x.featured)||null,items:items.filter(x=>!x.featured)})}));
 const lq=z.object({q:z.string().trim().max(60).optional(),category:z.string().regex(/^[a-z0-9-]{1,80}$/).optional(),size:E.size.optional(),min:z.coerce.number().min(0).max(1e6).optional(),max:z.coerce.number().min(0).max(1e6).optional(),
  sort:z.enum(['newest','price_asc','price_desc','name']).default('newest'),page:z.coerce.number().int().min(1).max(500).default(1),limit:z.coerce.number().int().min(1).max(48).default(24)}).strict();
 r.get('/products',wrap(async(req,res)=>{const f=parse(lq,req.query),w=["p.status='active'","c.status='active'"],a=[];
